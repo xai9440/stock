@@ -1,0 +1,7 @@
+schwabdev>=3.0.0,<4.0.0
+python-dotenv>=1.0.0
+
+# Dev dependencies (install with: pip install -r requirements-dev.txt)
+# pytest>=9.0.2
+# ruff>=0.15.5
+# mypy>=1.19.1
