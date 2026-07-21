@@ -131,14 +131,6 @@ The Schwab version adds production-facing protections such as:
 - structured JSON Lines trade logs
 - tick CSV logs for replay and review
 
-## Data, Credentials, and Safety
-
-- Keep `.env` files and API credentials out of Git.
-- Treat anything in live mode as capable of sending real orders.
-- Prefer `--dry-run` before any live session.
-- Review generated logs after each session, especially `logs/trades-*.jsonl` and `logs/ticks/*.csv`.
-- The existing session notes include known strategy and implementation issues that should be reviewed before live use.
-
 ## Development Notes
 
 - Offline strategy changes generally belong in `trade_simulator_v103/engine.py` and `trade_simulator_v103/config.py`.
