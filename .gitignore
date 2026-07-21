@@ -1,0 +1,19 @@
+# Local credentials and tokens
+.env
+.env.local
+*.env
+.tokens
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local runtime outputs
+logs/
+trade_simulator_v103_schwabdev/logs/
+trade_simulator_v103/sweep_outputs/
+
+# Virtual environments
+.venv/
+venv/
+env/

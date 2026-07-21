@@ -31,7 +31,7 @@ trade_simulator_v103/
 
 Installation example:
 
-```powershell
+```shell
 pip install pandas
 ```
 
@@ -39,8 +39,8 @@ pip install pandas
 
 ### 4.1 Recommended Method (Run Directly From the Current Directory)
 
-```powershell
-cd C:\acjsnb\pfin\Stock_simulator\trade_simulator_v102
+```shell
+cd trade_simulator_v103
 python main.py
 ```
 
@@ -52,9 +52,8 @@ python main.py
 
 ### 4.2 Package Mode
 
-```powershell
-cd C:\acjsnb\pfin\Stock_simulator
-python -m trade_simulator_v102.main
+```shell
+python -m trade_simulator_v103.main
 ```
 
 ## 5. Input Data Requirements
